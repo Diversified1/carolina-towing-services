@@ -1,0 +1,130 @@
+---
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+
+    <div class="footer-brand">
+      <p class="footer-name">Carolina Towing Services LLC</p>
+      <p class="footer-tagline">Steele Creek, Charlotte NC · Available 24/7</p>
+      <a href="tel:7047740107" class="footer-phone">704-774-0107</a>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <ul class="footer-nav__list">
+        <li><a href="/">Home</a></li>
+        <li><a href="/services">Services</a></li>
+        <li><a href="/york-sc">York, SC</a></li>
+        <li><a href="/clover-sc">Clover, SC</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Service Area</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-area">
+      <p class="footer-area__label">Service Area</p>
+      <p class="footer-area__cities">
+        Charlotte NC · Rock Hill SC · Fort Mill SC · Lake Wylie SC ·
+        Clover SC · Tega Cay SC · York SC
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; {currentYear} Carolina Towing Services LLC. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--clr-asphalt-mid);
+    border-top: 3px solid var(--clr-red);
+    margin-top: var(--sp-2xl);
+  }
+
+  .footer-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: var(--sp-2xl);
+    padding-block: var(--sp-2xl);
+    align-items: start;
+  }
+
+  .footer-name {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--clr-cream);
+    max-width: none;
+  }
+
+  .footer-tagline {
+    color: var(--clr-smoke);
+    font-size: 0.9rem;
+    margin-top: var(--sp-xs);
+    max-width: none;
+  }
+
+  .footer-phone {
+    display: inline-block;
+    margin-top: var(--sp-sm);
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    letter-spacing: 0.04em;
+    color: var(--clr-amber);
+    transition: color var(--transition);
+  }
+  .footer-phone:hover { color: var(--clr-cream); }
+
+  .footer-nav__list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-sm);
+  }
+
+  .footer-nav__list a {
+    font-size: 0.95rem;
+    color: var(--clr-smoke);
+    transition: color var(--transition);
+  }
+  .footer-nav__list a:hover { color: var(--clr-cream); }
+
+  .footer-area__label {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--clr-smoke);
+    margin-bottom: var(--sp-sm);
+    max-width: none;
+  }
+
+  .footer-area__cities {
+    font-size: 0.9rem;
+    color: var(--clr-smoke);
+    line-height: 1.8;
+  }
+
+  .footer-bottom {
+    border-top: 1px solid var(--clr-asphalt-lt);
+    padding-block: var(--sp-md);
+  }
+  .footer-bottom p {
+    font-size: 0.85rem;
+    color: var(--clr-smoke);
+    max-width: none;
+  }
+
+  @media (max-width: 767px) {
+    .footer-inner {
+      grid-template-columns: 1fr;
+      gap: var(--sp-xl);
+    }
+  }
+</style>

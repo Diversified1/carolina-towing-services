@@ -1,0 +1,243 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { Image } from 'astro:assets';
+import truckPortrait from '../assets/photos/wrecker-truck-portrait.jpg';
+import jeepImg from '../assets/photos/wheel-lift-jeep-compass-residential.jpg';
+import towingProof from '../assets/photos/wheel-lift-dodge-ram-towing-proof.jpg';
+---
+
+<BaseLayout
+  title="About Carolina Towing Services | Charlotte NC"
+  description="Carolina Towing Services is a locally owned towing and roadside company based in Steele Creek, Charlotte NC — available 24/7 across Charlotte and York County SC."
+>
+
+  <div class="page-intro">
+    <div class="container">
+      <span class="accent-rule" aria-hidden="true"></span>
+      <h1>Why Choose Carolina Towing Services</h1>
+      <p class="page-intro__sub">Locally owned. Steele Creek based. Always available.</p>
+    </div>
+  </div>
+
+  <!-- Primary truck portrait -->
+  <section class="truck-feature" aria-label="Our truck">
+    <div class="container truck-feature__inner">
+      <div class="truck-feature__photo">
+        <Image
+          src={truckPortrait}
+          alt="Carolina Towing Services Ram 3500 wrecker truck door, Charlotte NC"
+          widths={[600, 900, 1200]}
+          sizes="(max-width: 767px) 100vw, 55vw"
+          loading="eager"
+          class="truck-feature__img"
+        />
+      </div>
+      <div class="truck-feature__copy">
+        <span class="accent-rule" aria-hidden="true"></span>
+        <h2>Real Trucks. Real Response.</h2>
+        <p>When you call us, you're reaching the owner-operator — not a call center, not a broker who patches you through to whoever answers. We run our own trucks out of Steele Creek, and we're on the road across Charlotte NC and York County SC every day.</p>
+        <p>That's what local means. You get someone who knows these roads, who shows up when they say they will, and who treats your vehicle like it matters.</p>
+        <a href="tel:7047740107" class="btn btn--primary about-cta">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/>
+          </svg>
+          Call 704-774-0107
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- What sets us apart -->
+  <section class="section" aria-labelledby="apart-heading">
+    <div class="container">
+      <span class="accent-rule" aria-hidden="true"></span>
+      <h2 id="apart-heading">What You Get When You Call Us</h2>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar__icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+            </svg>
+          </div>
+          <h3>24/7, No Exceptions</h3>
+          <p>Breakdowns don't wait for business hours. We're dispatching around the clock — nights, weekends, holidays. Same number, same service, every time.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar__icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+          </div>
+          <h3>Local to the Area</h3>
+          <p>We're based in Steele Creek — right on the NC/SC line. We know the roads from I-77 and I-485 in Charlotte down through York County. Faster response, real local knowledge.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar__icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+            </svg>
+          </div>
+          <h3>Straight Pricing</h3>
+          <p>We quote upfront. No surprise fees when we arrive, no bait-and-switch. You know the cost before we hook up your vehicle.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar__icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 4H6C4.9 4 4 4.9 4 6v2.67L2 10v4h2v6h4v-6h8v6h4v-6h2v-4l-2-1.33V6c0-1.1-.9-2-2-2zm-5 5H6V6h7v3zm7 0h-5V6h5v3z"/>
+            </svg>
+          </div>
+          <h3>Full Service</h3>
+          <p>Towing, roadside, impound, battery — one number covers everything. We handle light-duty for cars, trucks, and SUVs, and we do on-site battery installs including EV 12V auxiliary service.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Secondary photo + coverage call to action -->
+  <section class="photo-cta-section" aria-label="Work photo and coverage">
+    <div class="container photo-cta-inner">
+      <div class="photo-cta__img-wrap photo-frame">
+        <Image
+          src={jeepImg}
+          alt="Carolina Towing Services towing a Jeep Compass from a residential gravel driveway"
+          widths={[480, 800]}
+          sizes="(max-width: 767px) 100vw, 45vw"
+          loading="lazy"
+          class="photo-cta__img"
+        />
+      </div>
+      <div class="photo-cta__copy">
+        <span class="accent-rule" aria-hidden="true"></span>
+        <h2>We Cover Charlotte to York County</h2>
+        <p>Our service area runs from Steele Creek and southwest Charlotte across the state line into Rock Hill, Fort Mill, Lake Wylie, Clover, Tega Cay, and York, SC. If you're stranded anywhere in that stretch, call us first.</p>
+        <div class="photo-cta__actions">
+          <a href="tel:7047740107" class="btn btn--amber">Call 704-774-0107</a>
+          <a href="/contact" class="btn btn--outline">View Full Service Area</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Third photo strip — proof of work -->
+  <section class="proof-strip" aria-label="Towing proof photo">
+    <div class="container">
+      <div class="proof-strip__photo photo-frame">
+        <Image
+          src={towingProof}
+          alt="Carolina Towing Services wheel-lift towing a Dodge Ram 1500"
+          widths={[800, 1200]}
+          sizes="100vw"
+          loading="lazy"
+          class="proof-strip__img"
+        />
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .page-intro {
+    background: var(--clr-asphalt);
+    padding-block: var(--sp-2xl) var(--sp-xl);
+    border-bottom: 1px solid var(--clr-asphalt-lt);
+  }
+  .page-intro h1 { margin-bottom: var(--sp-sm); }
+  .page-intro__sub {
+    font-size: 1.05rem;
+    color: var(--clr-smoke);
+    max-width: 50ch;
+  }
+
+  /* Truck feature */
+  .truck-feature {
+    padding-block: var(--sp-3xl);
+    border-bottom: 1px solid var(--clr-asphalt-lt);
+  }
+  .truck-feature__inner {
+    display: grid;
+    grid-template-columns: 55fr 45fr;
+    gap: var(--sp-2xl);
+    align-items: center;
+  }
+  .truck-feature__photo {
+    border-radius: var(--radius);
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+  .truck-feature__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .truck-feature__copy p { color: var(--clr-smoke); margin-bottom: var(--sp-md); }
+  .about-cta { display: inline-flex; align-items: center; gap: var(--sp-sm); margin-top: var(--sp-lg); }
+
+  /* Pillars */
+  .pillars {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--sp-xl);
+    margin-top: var(--sp-xl);
+  }
+  .pillar {
+    background: var(--clr-asphalt-mid);
+    border: 1px solid var(--clr-asphalt-lt);
+    border-radius: var(--radius);
+    padding: var(--sp-xl);
+  }
+  .pillar__icon {
+    color: var(--clr-red);
+    margin-bottom: var(--sp-md);
+  }
+  .pillar h3 {
+    color: var(--clr-cream);
+    margin-bottom: var(--sp-sm);
+    font-size: 1.15rem;
+  }
+  .pillar p { color: var(--clr-smoke); font-size: 0.95rem; line-height: 1.65; }
+
+  /* Photo CTA */
+  .photo-cta-section {
+    background: var(--clr-asphalt-mid);
+    border-top: 1px solid var(--clr-asphalt-lt);
+    border-bottom: 1px solid var(--clr-asphalt-lt);
+    padding-block: var(--sp-3xl);
+  }
+  .photo-cta-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-2xl);
+    align-items: center;
+  }
+  .photo-cta__img-wrap {
+    border-radius: var(--radius);
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+  .photo-cta__img { width: 100%; height: 100%; object-fit: cover; }
+  .photo-cta__copy p { color: var(--clr-smoke); margin-bottom: var(--sp-lg); }
+  .photo-cta__actions { display: flex; gap: var(--sp-md); flex-wrap: wrap; }
+
+  /* Proof strip */
+  .proof-strip { padding-block: var(--sp-2xl); }
+  .proof-strip__photo {
+    border-radius: var(--radius);
+    overflow: hidden;
+    max-height: 460px;
+  }
+  .proof-strip__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+  }
+
+  @media (max-width: 767px) {
+    .truck-feature__inner,
+    .photo-cta-inner {
+      grid-template-columns: 1fr;
+    }
+    .pillars { grid-template-columns: 1fr; }
+  }
+</style>

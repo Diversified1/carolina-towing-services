@@ -1,0 +1,363 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { Image } from 'astro:assets';
+import heroImg from '../assets/photos/wheel-lift-ram-1500-neighborhood.jpg';
+import towingImg from '../assets/photos/wheel-lift-dodge-ram-towing-proof.jpg';
+---
+
+<BaseLayout
+  title="Carolina Towing Services | Charlotte NC & York County SC"
+  description="Stranded in Charlotte NC or York County SC? Carolina Towing Services is 24/7 — towing, roadside, battery & impound. Call 704-774-0107."
+>
+
+  <!-- Hero: split-screen — text left, truck right -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero__content">
+      <span class="accent-rule" aria-hidden="true"></span>
+      <h1 id="hero-heading">
+        24/7 Towing &amp;<br>Roadside<br>Assistance
+      </h1>
+      <p class="hero__area">Charlotte NC &amp; York County SC</p>
+      <a href="tel:7047740107" class="hero__number" aria-label="Call Carolina Towing Services at 704-774-0107">
+        704-774-0107
+      </a>
+      <p class="hero__sub">Locally owned · Steele Creek base · Always available</p>
+      <div class="hero__actions">
+        <a href="tel:7047740107" class="btn btn--amber">Call Now</a>
+        <a href="/services" class="btn btn--outline">Our Services</a>
+      </div>
+    </div>
+
+    <div class="hero__media">
+      <Image
+        src={heroImg}
+        alt="Carolina Towing Services wrecker wheel-lift towing a silver Dodge Ram 1500 in a Charlotte NC neighborhood"
+        widths={[600, 900, 1200]}
+        sizes="(max-width: 767px) 100vw, 50vw"
+        loading="eager"
+        decoding="async"
+        class="hero__photo"
+      />
+    </div>
+  </section>
+
+  <!-- Trust bar -->
+  <div class="trust-bar">
+    <div class="container">
+      <ul class="trust-bar__items" role="list">
+        <li class="trust-item">
+          <svg class="trust-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+          </svg>
+          24/7 Dispatch
+        </li>
+        <li class="trust-item">
+          <svg class="trust-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+          </svg>
+          Steele Creek, Charlotte NC
+        </li>
+        <li class="trust-item">
+          <svg class="trust-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18 4H6C4.9 4 4 4.9 4 6v2.67L2 10v4h2v6h4v-6h8v6h4v-6h2v-4l-2-1.33V6c0-1.1-.9-2-2-2zm-5 5H6V6h7v3zm7 0h-5V6h5v3z"/>
+          </svg>
+          Charlotte NC to York County SC
+        </li>
+        <li class="trust-item">
+          <svg class="trust-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+          Locally Owned &amp; Operated
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Services overview -->
+  <section class="section" aria-labelledby="services-heading">
+    <div class="container">
+      <span class="accent-rule" aria-hidden="true"></span>
+      <h2 id="services-heading">What We Do</h2>
+      <p class="section-intro">Light-duty towing, roadside help, private property removal, and battery installs — all under one number.</p>
+
+      <div class="service-grid" style="margin-top: var(--sp-xl);">
+        <a href="/services#towing" class="service-card animate-in" style="--delay: 0ms">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 4H6C4.9 4 4 4.9 4 6v2.67L2 10v4h2v6h4v-6h8v6h4v-6h2v-4l-2-1.33V6c0-1.1-.9-2-2-2zm-5 5H6V6h7v3zm7 0h-5V6h5v3z"/>
+            </svg>
+          </div>
+          <h3>Towing</h3>
+          <p>Light-duty wheel-lift and flatbed. Any vehicle, any time of day or night.</p>
+        </a>
+
+        <a href="/services#roadside" class="service-card animate-in" style="--delay: 80ms">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2a5 5 0 100 10A5 5 0 0012 2zm0 8a3 3 0 110-6 3 3 0 010 6zm-7 9a7 7 0 0114 0H5z"/>
+            </svg>
+          </div>
+          <h3>Roadside Assistance</h3>
+          <p>Jump starts, flat tire changes, fuel delivery, and lockout help.</p>
+        </a>
+
+        <a href="/services#impound" class="service-card animate-in" style="--delay: 160ms">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+            </svg>
+          </div>
+          <h3>Private Property Impound</h3>
+          <p>Unauthorized vehicle removal for property managers, HOAs, and businesses.</p>
+        </a>
+
+        <a href="/services#battery" class="service-card animate-in" style="--delay: 240ms">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4zM13 18h-2v-2h2v2zm0-4h-2V9h2v5z"/>
+            </svg>
+          </div>
+          <h3>Battery Installs</h3>
+          <p>Standard 12V replacement and EV 12V auxiliary battery service — on site, day or night.</p>
+        </a>
+      </div>
+
+      <div style="margin-top: var(--sp-xl); text-align: center;">
+        <a href="/services" class="btn btn--primary">See All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Towing proof photo -->
+  <section class="proof-section" aria-label="Towing in action">
+    <div class="container proof-inner">
+      <div class="proof-photo photo-frame">
+        <Image
+          src={towingImg}
+          alt="Carolina Towing Services wheel-lift towing a Dodge Ram 1500"
+          widths={[480, 800, 1000]}
+          sizes="(max-width: 767px) 100vw, 50vw"
+          loading="lazy"
+          class="proof-photo__img"
+        />
+      </div>
+      <div class="proof-copy">
+        <span class="accent-rule" aria-hidden="true"></span>
+        <h2>On the Scene When You Need Us</h2>
+        <p>Whether you're on I-77 in Charlotte or a back road in York County, we dispatch from Steele Creek and reach you fast. Real trucks, real response — not a broker or call center.</p>
+        <a href="tel:7047740107" class="btn btn--primary" style="margin-top: var(--sp-lg);">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/>
+          </svg>
+          Call 704-774-0107
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service area -->
+  <section class="section section--sm area-section" aria-labelledby="area-heading">
+    <div class="container">
+      <span class="accent-rule" aria-hidden="true"></span>
+      <h2 id="area-heading">Service Area</h2>
+      <p>Based in Steele Creek, covering the NC/SC border region:</p>
+      <ul class="area-list" role="list">
+        <li><a href="/">Charlotte, NC</a></li>
+        <li><a href="/york-sc">York, SC</a></li>
+        <li><a href="/clover-sc">Clover, SC</a></li>
+        <li>Rock Hill, SC</li>
+        <li>Fort Mill, SC</li>
+        <li>Lake Wylie, SC</li>
+        <li>Tega Cay, SC</li>
+      </ul>
+      <a href="/contact" class="btn btn--outline" style="margin-top: var(--sp-lg);">Full Service Area</a>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  /* ---- Hero ---- */
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 88dvh;
+  }
+
+  .hero__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: var(--sp-3xl) var(--sp-2xl) var(--sp-3xl) var(--sp-xl);
+    background: var(--clr-asphalt);
+  }
+
+  .hero__content h1 {
+    color: var(--clr-cream);
+    margin-bottom: var(--sp-md);
+  }
+
+  .hero__area {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--clr-smoke);
+    margin-bottom: var(--sp-lg);
+    max-width: none;
+  }
+
+  .hero__number {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: 0.04em;
+    color: var(--clr-amber);
+    line-height: 1;
+    margin-bottom: var(--sp-sm);
+    display: block;
+    transition: color var(--transition);
+  }
+  .hero__number:hover { color: var(--clr-cream); }
+
+  .hero__sub {
+    font-size: 0.85rem;
+    color: var(--clr-smoke);
+    letter-spacing: 0.04em;
+    margin-bottom: var(--sp-xl);
+    max-width: none;
+  }
+
+  .hero__actions {
+    display: flex;
+    gap: var(--sp-md);
+    flex-wrap: wrap;
+  }
+
+  .hero__media {
+    position: relative;
+    overflow: hidden;
+    background: var(--clr-asphalt-mid);
+  }
+
+  .hero__photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @media (max-width: 767px) {
+    .hero {
+      grid-template-columns: 1fr;
+      min-height: auto;
+    }
+    .hero__media {
+      min-height: 52vw;
+      order: -1;
+    }
+    .hero__content {
+      padding: var(--sp-xl) var(--sp-lg);
+    }
+  }
+
+  /* ---- Proof section ---- */
+  .proof-section {
+    background: var(--clr-asphalt-mid);
+    padding-block: var(--sp-2xl);
+    border-top: 1px solid var(--clr-asphalt-lt);
+    border-bottom: 1px solid var(--clr-asphalt-lt);
+  }
+
+  .proof-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-2xl);
+    align-items: center;
+  }
+
+  .proof-photo {
+    border-radius: var(--radius);
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+
+  .proof-photo__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .proof-copy p { color: var(--clr-smoke); }
+
+  @media (max-width: 767px) {
+    .proof-inner {
+      grid-template-columns: 1fr;
+      gap: var(--sp-xl);
+    }
+  }
+
+  /* ---- Service cards ---- */
+  .service-card {
+    display: block;
+    background: var(--clr-asphalt-mid);
+    border: 1px solid var(--clr-asphalt-lt);
+    border-radius: var(--radius);
+    padding: var(--sp-xl) var(--sp-lg);
+    text-decoration: none;
+    transition: border-color var(--transition), transform var(--transition);
+  }
+
+  .service-card:hover,
+  .service-card:focus-visible {
+    border-color: var(--clr-red);
+    transform: translateY(-3px);
+  }
+
+  .service-card__icon {
+    color: var(--clr-red);
+    margin-bottom: var(--sp-md);
+  }
+
+  .service-card h3 {
+    color: var(--clr-cream);
+    margin-bottom: var(--sp-sm);
+    font-size: 1.3rem;
+  }
+
+  .service-card p {
+    color: var(--clr-smoke);
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  /* ---- Section intro ---- */
+  .section-intro {
+    color: var(--clr-smoke);
+    font-size: 1.05rem;
+    margin-top: var(--sp-md);
+  }
+
+  /* ---- Area section ---- */
+  .area-section { background: var(--clr-asphalt-mid); }
+
+  .area-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-sm) var(--sp-xl);
+    margin-top: var(--sp-lg);
+  }
+
+  .area-list li {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--clr-smoke);
+  }
+
+  .area-list a {
+    color: var(--clr-cream);
+    transition: color var(--transition);
+  }
+  .area-list a:hover { color: var(--clr-amber); }
+</style>

@@ -1,0 +1,299 @@
+/* Design tokens
+   Palette rationale:
+   - Asphalt (#1A1D21): blue-grey near-black — night pavement, not pure black
+   - Safety red (#C8102E): SAE/emergency red, authority and trust; not brand-flat red
+   - Amber (#E8A020): halogen headlights, road markers, reflective safety trim
+   - Cream (#F0EBE3): warm off-white, dashboard-lit paper
+   - Smoke (#8B95A3): secondary text on dark
+   Avoids: neon + dark (cyberpunk), white + single primary (SaaS), flat red + white (towing template)
+*/
+:root {
+  --clr-asphalt:     #1A1D21;
+  --clr-asphalt-mid: #272B30;
+  --clr-asphalt-lt:  #363C43;
+  --clr-red:         #C8102E;
+  --clr-red-dk:      #A00D24;
+  --clr-amber:       #E8A020;
+  --clr-cream:       #F0EBE3;
+  --clr-white:       #FFFFFF;
+  --clr-smoke:       #8B95A3;
+
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-body:    'Inter', sans-serif;
+
+  --sp-2xs: 0.25rem;
+  --sp-xs:  0.5rem;
+  --sp-sm:  0.75rem;
+  --sp-md:  1rem;
+  --sp-lg:  1.5rem;
+  --sp-xl:  2.5rem;
+  --sp-2xl: 4rem;
+  --sp-3xl: 6rem;
+
+  --max-w: 1200px;
+  --radius: 3px;
+  --transition: 180ms ease;
+}
+
+/* Reset */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--clr-asphalt);
+  color: var(--clr-cream);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100dvh;
+  /* bottom padding so sticky call bar never covers content on mobile */
+  padding-bottom: 72px;
+}
+
+@media (min-width: 768px) {
+  body { padding-bottom: 0; }
+}
+
+/* Typography */
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  line-height: 1.05;
+}
+
+h1 { font-size: clamp(2.4rem, 7vw, 4.5rem); }
+h2 { font-size: clamp(1.8rem, 4.5vw, 3rem); }
+h3 { font-size: clamp(1.25rem, 3vw, 1.75rem); }
+h4 { font-size: 1.1rem; letter-spacing: 0.06em; }
+
+p { max-width: 62ch; }
+p + p { margin-top: var(--sp-md); }
+
+a { color: inherit; text-decoration: none; }
+
+img { max-width: 100%; height: auto; display: block; }
+
+/* Layout helpers */
+.container {
+  width: min(100%, var(--max-w));
+  margin-inline: auto;
+  padding-inline: var(--sp-lg);
+}
+
+.section { padding-block: var(--sp-2xl); }
+.section--sm { padding-block: var(--sp-xl); }
+
+/* Accent rule — 4px safety-red bar, the brand's subtle signature */
+.accent-rule {
+  display: block;
+  width: 48px;
+  height: 4px;
+  background: var(--clr-red);
+  margin-bottom: var(--sp-lg);
+  flex-shrink: 0;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-xs);
+  padding: 0.9em 1.6em;
+  border-radius: var(--radius);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  transition: background var(--transition), color var(--transition);
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+}
+
+.btn--primary {
+  background: var(--clr-red);
+  color: var(--clr-white);
+}
+.btn--primary:hover, .btn--primary:focus-visible {
+  background: var(--clr-red-dk);
+}
+
+.btn--amber {
+  background: var(--clr-amber);
+  color: var(--clr-asphalt);
+}
+.btn--amber:hover, .btn--amber:focus-visible {
+  background: #d08c12;
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--clr-cream);
+  border: 2px solid var(--clr-asphalt-lt);
+}
+.btn--outline:hover, .btn--outline:focus-visible {
+  border-color: var(--clr-red);
+  color: var(--clr-cream);
+}
+
+/* Focus */
+:focus-visible {
+  outline: 3px solid var(--clr-amber);
+  outline-offset: 3px;
+}
+
+/* Utility text */
+.text-smoke  { color: var(--clr-smoke); }
+.text-amber  { color: var(--clr-amber); }
+.text-red    { color: var(--clr-red); }
+.text-cream  { color: var(--clr-cream); }
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html { scroll-behavior: auto; }
+}
+
+/* Section fade-in — only when motion is OK */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animate-in {
+    animation: fade-up 0.55s ease both;
+  }
+  .animate-in[style*="--delay"] {
+    animation-delay: var(--delay, 0ms);
+  }
+}
+
+/* Card */
+.card {
+  background: var(--clr-asphalt-mid);
+  border: 1px solid var(--clr-asphalt-lt);
+  border-radius: var(--radius);
+  padding: var(--sp-xl) var(--sp-lg);
+}
+
+/* Service grid */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--sp-md);
+}
+
+/* Two-column layout */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-2xl);
+  align-items: center;
+}
+
+@media (max-width: 767px) {
+  .two-col { grid-template-columns: 1fr; gap: var(--sp-xl); }
+}
+
+/* Photo with overlay */
+.photo-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* SVG battery animation for battery section */
+@keyframes charge-pulse {
+  0%, 100% { opacity: 0.4; }
+  50%       { opacity: 1; }
+}
+
+.battery-icon .charge-bar {
+  animation: charge-pulse 1.8s ease-in-out infinite;
+}
+
+.battery-icon .charge-bar:nth-child(2) { animation-delay: 0.3s; }
+.battery-icon .charge-bar:nth-child(3) { animation-delay: 0.6s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .battery-icon .charge-bar { animation: none; opacity: 1; }
+}
+
+/* Trust bar */
+.trust-bar {
+  background: var(--clr-asphalt-mid);
+  border-top: 1px solid var(--clr-asphalt-lt);
+  border-bottom: 1px solid var(--clr-asphalt-lt);
+  padding-block: var(--sp-lg);
+}
+
+.trust-bar__items {
+  display: flex;
+  gap: var(--sp-xl);
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-sm);
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--clr-cream);
+}
+
+.trust-item__icon {
+  color: var(--clr-red);
+  flex-shrink: 0;
+}
+
+/* City page hero */
+.page-hero {
+  position: relative;
+  min-height: 380px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.page-hero__bg {
+  position: absolute;
+  inset: 0;
+}
+
+.page-hero__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.page-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(26,29,33,0.92) 40%, rgba(26,29,33,0.45) 100%);
+}
+
+.page-hero__content {
+  position: relative;
+  z-index: 1;
+  padding: var(--sp-2xl) 0;
+  width: 100%;
+}

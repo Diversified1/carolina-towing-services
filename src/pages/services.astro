@@ -1,0 +1,364 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { Image } from 'astro:assets';
+import towingImg from '../assets/photos/wheel-lift-dodge-ram-towing-proof.jpg';
+import towingImg2 from '../assets/photos/wheel-lift-sedan-tow-yard.jpg';
+import roadsideImg from '../assets/photos/wheel-lift-ford-f150-commercial.jpg';
+import impoundImg from '../assets/photos/private-property-tow-kia-sorento.jpg';
+---
+
+<BaseLayout
+  title="Towing & Roadside Services | Carolina Towing Services LLC"
+  description="24/7 towing, roadside assistance, private property impound, and battery installs in Charlotte NC and York County SC. Call 704-774-0107."
+>
+
+  <div class="page-intro">
+    <div class="container">
+      <span class="accent-rule" aria-hidden="true"></span>
+      <h1>Our Services</h1>
+      <p class="page-intro__sub">Charlotte NC and York County SC — available 24 hours, every day.</p>
+    </div>
+  </div>
+
+  <!-- Towing -->
+  <section id="towing" class="service-section" aria-labelledby="towing-heading">
+    <div class="container svc-inner">
+      <div class="svc-media">
+        <div class="svc-photo photo-frame">
+          <Image
+            src={towingImg}
+            alt="Carolina Towing Services wheel-lift towing a Dodge Ram 1500"
+            widths={[480, 800, 1000]}
+            sizes="(max-width: 767px) 100vw, 48vw"
+            loading="eager"
+            class="svc-photo__img"
+          />
+        </div>
+        <div class="svc-photo svc-photo--secondary photo-frame">
+          <Image
+            src={towingImg2}
+            alt="Carolina Towing Services wheel-lift towing a navy sedan at the tow yard"
+            widths={[400, 700]}
+            sizes="(max-width: 767px) 100vw, 35vw"
+            loading="lazy"
+            class="svc-photo__img"
+          />
+        </div>
+      </div>
+      <div class="svc-copy">
+        <span class="svc-number" aria-hidden="true">01</span>
+        <span class="accent-rule" aria-hidden="true"></span>
+        <h2 id="towing-heading">Towing</h2>
+        <p>Wheel-lift and flatbed towing for passenger cars, trucks, SUVs, and vans. Whether you're broken down on I-77, stuck on a surface street in Charlotte, or stranded in York County, we get there fast and move your vehicle safely.</p>
+        <ul class="svc-bullets">
+          <li>Light-duty towing for cars, trucks, and SUVs</li>
+          <li>Accident recovery and scene clearance</li>
+          <li>Long-distance towing available</li>
+          <li>No hidden fees — upfront pricing</li>
+        </ul>
+        <a href="tel:7047740107" class="btn btn--primary svc-cta">Call for a Tow</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- Roadside Assistance -->
+  <section id="roadside" class="service-section" aria-labelledby="roadside-heading">
+    <div class="container svc-inner svc-inner--reversed">
+      <div class="svc-copy">
+        <span class="svc-number" aria-hidden="true">02</span>
+        <span class="accent-rule" aria-hidden="true"></span>
+        <h2 id="roadside-heading">Roadside Assistance</h2>
+        <p>Don't tow what doesn't need to be towed. We handle common roadside problems right where you are — getting you back on the road without the hassle of a shop.</p>
+        <ul class="svc-bullets">
+          <li>Jump starts (gas and hybrid vehicles)</li>
+          <li>Flat tire changes — including TPMS reset</li>
+          <li>Emergency fuel delivery</li>
+          <li>Lockout service</li>
+        </ul>
+        <a href="tel:7047740107" class="btn btn--primary svc-cta">Get Roadside Help</a>
+      </div>
+      <div class="svc-media">
+        <div class="svc-photo photo-frame">
+          <Image
+            src={roadsideImg}
+            alt="Carolina Towing Services truck responding to a roadside call at a commercial building in Charlotte NC"
+            widths={[480, 800, 1000]}
+            sizes="(max-width: 767px) 100vw, 48vw"
+            loading="lazy"
+            class="svc-photo__img"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- Private Property Impound -->
+  <section id="impound" class="service-section" aria-labelledby="impound-heading">
+    <div class="container svc-inner">
+      <div class="svc-media">
+        <div class="svc-photo photo-frame">
+          <Image
+            src={impoundImg}
+            alt="Carolina Towing Services performing private property impound of a Kia Sorento in a Charlotte NC apartment parking lot"
+            widths={[480, 800, 1000]}
+            sizes="(max-width: 767px) 100vw, 48vw"
+            loading="lazy"
+            class="svc-photo__img"
+          />
+        </div>
+      </div>
+      <div class="svc-copy">
+        <span class="svc-number" aria-hidden="true">03</span>
+        <span class="accent-rule" aria-hidden="true"></span>
+        <h2 id="impound-heading">Private Property Impound</h2>
+        <p>Unauthorized vehicles in your lot or on your property? We remove them — clean, professional, and by the book. We work with property managers, HOA communities, and businesses across Charlotte and York County.</p>
+        <ul class="svc-bullets">
+          <li>Apartment and condo community lots</li>
+          <li>Commercial parking enforcement</li>
+          <li>HOA and neighborhood patrol</li>
+          <li>On-call and account-based service available</li>
+        </ul>
+        <a href="tel:7047740107" class="btn btn--primary svc-cta">Call for Impound Service</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- Battery Installs -->
+  <section id="battery" class="service-section" aria-labelledby="battery-heading">
+    <div class="container svc-inner svc-inner--reversed">
+      <div class="svc-copy">
+        <span class="svc-number" aria-hidden="true">04</span>
+        <span class="accent-rule" aria-hidden="true"></span>
+        <h2 id="battery-heading">Battery Installs</h2>
+        <p>Dead battery, no time to waste. We carry standard 12V batteries and install them on site — no shop trip required. We'll test your charging system before we leave so you know it's actually fixed.</p>
+        <p class="svc-ev-note"><strong>EV owners:</strong> We service the 12V auxiliary battery on electric vehicles — the one that powers your electronics and door locks. We do <em>not</em> service the high-voltage traction pack. If your car won't start or open because the 12V is dead, we can help.</p>
+        <ul class="svc-bullets">
+          <li>Standard 12V battery replacement — all vehicle types</li>
+          <li>EV 12V auxiliary battery service (jump or replace)</li>
+          <li>Charging system test included</li>
+          <li>On-site installation — we come to you</li>
+        </ul>
+        <a href="tel:7047740107" class="btn btn--primary svc-cta">Call for Battery Service</a>
+      </div>
+      <div class="svc-media">
+        <!-- Battery animation — no photo exists for this service -->
+        <div class="battery-anim-wrap" aria-label="Battery service illustration" role="img">
+          <div class="battery-shell">
+            <div class="battery-cap" aria-hidden="true"></div>
+            <div class="battery-body" aria-hidden="true">
+              <div class="battery-fill" aria-hidden="true"></div>
+              <div class="battery-bolt" aria-hidden="true">
+                <svg width="40" height="60" viewBox="0 0 24 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M14 2L4 20h8l-2 14 10-18h-8L14 2z" fill="currentColor"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <p class="battery-anim-label">On-site battery install<br>— gas &amp; EV 12V</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  /* Page intro */
+  .page-intro {
+    background: var(--clr-asphalt);
+    padding-block: var(--sp-2xl) var(--sp-xl);
+    border-bottom: 1px solid var(--clr-asphalt-lt);
+  }
+  .page-intro h1 { margin-bottom: var(--sp-sm); }
+  .page-intro__sub {
+    font-size: 1.05rem;
+    color: var(--clr-smoke);
+    max-width: 50ch;
+  }
+
+  /* Service sections */
+  .service-section {
+    padding-block: var(--sp-3xl);
+    border-bottom: 1px solid var(--clr-asphalt-lt);
+  }
+  .service-section:last-of-type { border-bottom: none; }
+
+  .svc-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-2xl);
+    align-items: start;
+  }
+  .svc-inner--reversed { direction: rtl; }
+  .svc-inner--reversed > * { direction: ltr; }
+
+  .svc-media {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-md);
+  }
+
+  .svc-photo {
+    border-radius: var(--radius);
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+  .svc-photo--secondary {
+    aspect-ratio: 16 / 9;
+  }
+  .svc-photo__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .svc-number {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 4rem;
+    line-height: 1;
+    color: var(--clr-asphalt-lt);
+    margin-bottom: var(--sp-sm);
+    user-select: none;
+  }
+
+  .svc-copy h2 { margin-bottom: var(--sp-md); }
+  .svc-copy p { color: var(--clr-smoke); margin-bottom: var(--sp-md); }
+
+  .svc-ev-note {
+    background: var(--clr-asphalt-mid);
+    border-left: 3px solid var(--clr-amber);
+    padding: var(--sp-md) var(--sp-lg);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 0.95rem !important;
+    color: var(--clr-smoke) !important;
+  }
+  .svc-ev-note strong { color: var(--clr-amber); }
+
+  .svc-bullets {
+    list-style: none;
+    margin-bottom: var(--sp-lg);
+  }
+  .svc-bullets li {
+    padding: var(--sp-xs) 0;
+    padding-left: var(--sp-lg);
+    color: var(--clr-smoke);
+    font-size: 0.95rem;
+    position: relative;
+  }
+  .svc-bullets li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 8px;
+    height: 2px;
+    background: var(--clr-red);
+    transform: translateY(-50%);
+  }
+
+  .svc-cta { display: inline-flex; align-items: center; gap: var(--sp-sm); }
+
+  .section-divider {
+    height: 1px;
+    background: var(--clr-asphalt-lt);
+  }
+
+  /* Battery animation */
+  .battery-anim-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--sp-xl);
+    background: var(--clr-asphalt-mid);
+    border: 1px solid var(--clr-asphalt-lt);
+    border-radius: var(--radius);
+    padding: var(--sp-2xl);
+    aspect-ratio: 4 / 3;
+  }
+
+  .battery-shell {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .battery-body {
+    width: 100px;
+    height: 180px;
+    border: 3px solid var(--clr-smoke);
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .battery-cap {
+    width: 36px;
+    height: 10px;
+    background: var(--clr-smoke);
+    border-radius: 3px 3px 0 0;
+    align-self: flex-start;
+    margin-top: 4px;
+  }
+
+  .battery-fill {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--clr-red);
+    animation: charge-pulse 2.4s ease-in-out infinite;
+    opacity: 0.85;
+  }
+
+  @keyframes charge-pulse {
+    0%   { height: 15%; }
+    60%  { height: 90%; }
+    80%  { height: 90%; background: var(--clr-amber); }
+    100% { height: 15%; background: var(--clr-red); }
+  }
+
+  .battery-bolt {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--clr-cream);
+    z-index: 1;
+  }
+
+  .battery-anim-label {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--clr-smoke);
+    font-size: 0.9rem;
+    text-align: center;
+    line-height: 1.5;
+    max-width: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .battery-fill { animation: none; height: 60%; }
+  }
+
+  @media (max-width: 767px) {
+    .svc-inner, .svc-inner--reversed {
+      grid-template-columns: 1fr;
+      direction: ltr;
+    }
+    .svc-inner--reversed > * { direction: ltr; }
+
+    .svc-media { order: -1; }
+
+    .battery-anim-wrap { aspect-ratio: 3 / 2; }
+  }
+</style>

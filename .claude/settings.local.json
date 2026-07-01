@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:alleycattowing.com)",
+      "WebFetch(domain:boboswrecker.com)",
+      "WebSearch",
+      "WebFetch(domain:bigdaddytowingnc.com)",
+      "WebFetch(domain:www.kjtowingcharlotte.com)",
+      "Bash(rm -f -- -quality)",
+      "Bash(mv IMG_1732.JPG wheel-lift-ram-1500-neighborhood.jpg)",
+      "Bash(mv IMG_1283.jpeg wheel-lift-dodge-ram-towing-proof.jpg)",
+      "Bash(mv IMG_0841.JPG private-property-tow-kia-sorento.jpg)",
+      "Bash(mv IMG_1866.jpeg wheel-lift-sedan-tow-yard.jpg)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(node -e \"const s=require\\('./node_modules/@astrojs/sitemap/dist/index.js'\\); console.log\\('ok'\\)\")"
+    ]
+  }
+}

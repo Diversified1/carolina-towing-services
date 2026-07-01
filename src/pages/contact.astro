@@ -1,0 +1,316 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Service Area & Contact | Carolina Towing Services"
+  description="Carolina Towing Services covers Charlotte NC and York County SC — Rock Hill, Fort Mill, Lake Wylie, Clover, Tega Cay, and York. Call 704-774-0107 for 24/7 towing and roadside."
+>
+
+  <div class="page-intro">
+    <div class="container">
+      <span class="accent-rule" aria-hidden="true"></span>
+      <h1>Service Area &amp; Contact</h1>
+      <p class="page-intro__sub">One number. Charlotte NC and York County SC. Always available.</p>
+    </div>
+  </div>
+
+  <!-- Big phone section -->
+  <section class="call-section" aria-labelledby="call-heading">
+    <div class="container call-inner">
+      <div class="call-block">
+        <h2 id="call-heading">Call to Dispatch</h2>
+        <p>This is the only way to reach us — we're on the road, not behind a desk. Call now and we'll pick up.</p>
+        <a href="tel:7047740107" class="call-number" aria-label="Call Carolina Towing Services at 704-774-0107">
+          704-774-0107
+        </a>
+        <p class="call-availability">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+          </svg>
+          Available 24 hours · 7 days a week · 365 days a year
+        </p>
+      </div>
+      <div class="base-block">
+        <p class="base-label">Dispatch Base</p>
+        <p class="base-location">Steele Creek<br>Charlotte, NC 28278</p>
+        <p class="base-note">We dispatch from Steele Creek — on the NC/SC border — giving us fast access to both Charlotte and York County SC.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service area detail -->
+  <section class="section" aria-labelledby="area-heading">
+    <div class="container">
+      <span class="accent-rule" aria-hidden="true"></span>
+      <h2 id="area-heading">Full Service Area</h2>
+      <p class="area-intro">We cover southwest Charlotte NC and the York County, SC communities across the state line:</p>
+
+      <div class="area-grid">
+
+        <div class="area-card area-card--nc">
+          <p class="area-card__state">North Carolina</p>
+          <ul class="area-card__cities">
+            <li>
+              <a href="/">Charlotte, NC</a>
+              <span class="area-detail">Including Steele Creek, Berewick, Palisades, Ballantyne, and surrounding areas</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="area-card area-card--sc">
+          <p class="area-card__state">South Carolina — York County</p>
+          <ul class="area-card__cities">
+            <li>
+              <a href="/york-sc">York, SC</a>
+              <span class="area-detail">York city and surrounding York County</span>
+            </li>
+            <li>
+              <a href="/clover-sc">Clover, SC</a>
+              <span class="area-detail">Clover and the Lake Wylie lakefront communities</span>
+            </li>
+            <li>Rock Hill, SC</li>
+            <li>Fort Mill, SC</li>
+            <li>Lake Wylie, SC</li>
+            <li>Tega Cay, SC</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="area-note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+        </svg>
+        Not sure if we cover your location? Call us — if we can get there, we will.
+      </div>
+    </div>
+  </section>
+
+  <!-- Services reminder -->
+  <section class="section section--sm services-reminder" aria-labelledby="svc-reminder-heading">
+    <div class="container">
+      <span class="accent-rule" aria-hidden="true"></span>
+      <h2 id="svc-reminder-heading">What We Handle</h2>
+      <ul class="svc-reminder-list">
+        <li><a href="/services#towing">Towing</a></li>
+        <li><a href="/services#roadside">Roadside Assistance</a></li>
+        <li><a href="/services#impound">Private Property Impound</a></li>
+        <li><a href="/services#battery">Battery Installs — 12V &amp; EV auxiliary</a></li>
+      </ul>
+      <p style="margin-top: var(--sp-xl); color: var(--clr-smoke);">Need something else? Call and describe the situation — we'll tell you if we can help.</p>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .page-intro {
+    background: var(--clr-asphalt);
+    padding-block: var(--sp-2xl) var(--sp-xl);
+    border-bottom: 1px solid var(--clr-asphalt-lt);
+  }
+  .page-intro h1 { margin-bottom: var(--sp-sm); }
+  .page-intro__sub {
+    font-size: 1.05rem;
+    color: var(--clr-smoke);
+    max-width: 50ch;
+  }
+
+  /* Call section */
+  .call-section {
+    background: var(--clr-asphalt-mid);
+    border-bottom: 1px solid var(--clr-asphalt-lt);
+    padding-block: var(--sp-3xl);
+  }
+  .call-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-3xl);
+    align-items: center;
+  }
+
+  .call-block h2 { margin-bottom: var(--sp-md); }
+  .call-block > p { color: var(--clr-smoke); margin-bottom: var(--sp-lg); }
+
+  .call-number {
+    display: block;
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    letter-spacing: 0.04em;
+    color: var(--clr-amber);
+    line-height: 1;
+    margin-bottom: var(--sp-md);
+    transition: color var(--transition);
+  }
+  .call-number:hover { color: var(--clr-cream); }
+
+  .call-availability {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-xs);
+    font-size: 0.9rem;
+    color: var(--clr-smoke);
+    max-width: none;
+  }
+
+  .base-block {
+    background: var(--clr-asphalt);
+    border: 1px solid var(--clr-asphalt-lt);
+    border-radius: var(--radius);
+    padding: var(--sp-2xl);
+    border-left: 4px solid var(--clr-red);
+  }
+
+  .base-label {
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--clr-amber);
+    margin-bottom: var(--sp-sm);
+    max-width: none;
+  }
+
+  .base-location {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    letter-spacing: 0.02em;
+    color: var(--clr-cream);
+    line-height: 1.3;
+    margin-bottom: var(--sp-md);
+    max-width: none;
+  }
+
+  .base-note {
+    font-size: 0.9rem;
+    color: var(--clr-smoke);
+    line-height: 1.65;
+    max-width: none;
+  }
+
+  /* Area grid */
+  .area-intro {
+    color: var(--clr-smoke);
+    margin-bottom: var(--sp-xl);
+  }
+
+  .area-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-xl);
+    margin-top: var(--sp-xl);
+  }
+
+  .area-card {
+    background: var(--clr-asphalt-mid);
+    border: 1px solid var(--clr-asphalt-lt);
+    border-radius: var(--radius);
+    padding: var(--sp-xl);
+  }
+
+  .area-card--nc { border-top: 3px solid #002868; } /* NC blue — small, tasteful nod to state color */
+  .area-card--sc { border-top: 3px solid var(--clr-red); }
+
+  .area-card__state {
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--clr-smoke);
+    margin-bottom: var(--sp-lg);
+    max-width: none;
+  }
+
+  .area-card__cities {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-md);
+  }
+
+  .area-card__cities li {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .area-card__cities a {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--clr-cream);
+    transition: color var(--transition);
+  }
+  .area-card__cities a:hover { color: var(--clr-amber); }
+
+  .area-card__cities li:not(:has(a)) {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--clr-smoke);
+  }
+
+  .area-detail {
+    font-size: 0.82rem;
+    color: var(--clr-smoke);
+    font-style: italic;
+    line-height: 1.4;
+  }
+
+  .area-note {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-sm);
+    margin-top: var(--sp-xl);
+    color: var(--clr-smoke);
+    font-size: 0.95rem;
+    font-style: italic;
+  }
+  .area-note svg { flex-shrink: 0; color: var(--clr-amber); }
+
+  /* Services reminder */
+  .services-reminder {
+    background: var(--clr-asphalt-mid);
+    border-top: 1px solid var(--clr-asphalt-lt);
+  }
+
+  .svc-reminder-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-sm);
+    margin-top: var(--sp-lg);
+  }
+  .svc-reminder-list li {
+    padding-left: var(--sp-lg);
+    position: relative;
+    font-size: 1rem;
+    color: var(--clr-smoke);
+  }
+  .svc-reminder-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 8px;
+    height: 2px;
+    background: var(--clr-red);
+    transform: translateY(-50%);
+  }
+  .svc-reminder-list a {
+    color: var(--clr-cream);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .svc-reminder-list a:hover { color: var(--clr-amber); }
+
+  @media (max-width: 767px) {
+    .call-inner { grid-template-columns: 1fr; }
+    .area-grid { grid-template-columns: 1fr; }
+  }
+</style>
